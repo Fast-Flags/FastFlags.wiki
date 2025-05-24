@@ -7,3 +7,6 @@
 <h1 align="center">
   Welcome to the <strong><em>Fast-Flags Bot</em></strong> wiki!
 </h1>
+
+# 1) [FindFlag](https://github.com/Fast-Flags/FastFlags/wiki/FindFlag)
+MORE COMMANDS IN WIKI SOON!
