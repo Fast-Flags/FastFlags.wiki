@@ -9,6 +9,13 @@
 </h1>
 
 ---
+# Pages:
+
+## 1)[How to use FindFlag](https://github.com/Fast-Flags/FastFlags/wiki/FindFlag#1-how-to-use-findflag)
+
+## 2)[Keyword 1&2](https://github.com/Fast-Flags/FastFlags/wiki/FindFlag#keyword-12)
+
+## 3)[How to use case_sensetive](https://github.com/Fast-Flags/FastFlags/wiki/FindFlag#3-how-to-use-case-sensetive)
 
 # What is FindFlag?
 ###  `findflag` is a command that allows you to search for flags using one or two keywords. 
