@@ -46,3 +46,19 @@ For example, you can enter:
 
 This will perform a search for flags containing both words in their names.
 ![](https://media.discordapp.net/attachments/1285949000595275847/1375759729917427802/image.png?ex=6832db97&is=68318a17&hm=7e0d1c8647350d81196af4735ec9962418b40ad3b3101cad49d112dc10b427a3&=&width=1208&height=189)
+---
+# 3) How to use Case Sensetive
+### What is Case Sensitive?
+
+**Case Sensitive** is a search option that determines whether the search takes letter casing into account. By default, it is set to **false**.
+
+If you enable **Case Sensitive** by setting it to **true**, the search will not only check for matching keywords but also consider how those keywords are written.  
+
+For example:
+- If you enter `acr` as **Keyword 1**, it will match any flag containing the combination `acr`, regardless of letter case.
+- If you want to specifically find a flag where `ACR` is written in all capital letters, you should enable **Case Sensitive**.  
+
+This option helps when you need precise, case-specific results.
+![](https://media.discordapp.net/attachments/1285949000595275847/1375827113835495505/image_-_2025-05-24T162454.288_1.png?ex=68331a59&is=6831c8d9&hm=835514eb660663ea134d5e88c204f3584792b94e38d8a8783409743d2a03a359&=&width=1401&height=1197)
+## Set this to true to enable case sensetive:
+![](https://media.discordapp.net/attachments/1285949000595275847/1375827511178690560/image_-_2025-05-24T162714.853.png?ex=68331ab8&is=6831c938&hm=1777db61e908c5e48300b19f392afa1c8fd6d2c890f9299a89eb2ea95c3cc1ab&=&width=1593&height=93)
